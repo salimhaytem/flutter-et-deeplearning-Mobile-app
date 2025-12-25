@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "42054390898",
+    "project_id": "mobile00-d56a0",
+    "storage_bucket": "mobile00-d56a0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:42054390898:android:61baa8e173619acba4deeb",
+        "android_client_info": {
+          "package_name": "com.bounaim.smart_app_bounaim"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDtkbvVryvURBSNImrNdUmDskwrx_wngy8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
